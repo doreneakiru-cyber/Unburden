@@ -1,0 +1,12 @@
+:root {
+  --color-primary: #d99b45;
+  --color-primary-contrast: #21170b;
+  --color-bg: #090b10;
+  --color-surface: #151820;
+  --color-text: #f3eee5;
+  --color-muted: #aaa49a;
+  --font-heading: Georgia, ui-serif, serif;
+  --font-body: Inter, ui-sans-serif, system-ui, sans-serif;
+  --radius: 1.5rem;
+  --color-line: rgba(255, 255, 255, .1);
+}
